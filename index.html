@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dispatch Pulse — Sovereign Dispatch &amp; Demand Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="hero">
+      <div class="badge">LIVE ECOSYSTEM STORY VISUALIZER</div>
+      <h1>Dispatch Pulse</h1>
+      <p class="subtitle">
+        Interactive explorer for <strong>The Sovereign Dispatch</strong> (<code>api/issues.json</code>) &amp; <code>#demand-signals</code> breakthroughs.
+      </p>
+    </header>
+
+    <section class="controls card">
+      <input id="search-input" type="search" placeholder="Search issues, artifacts, or demand signals (e.g. x402, mcp-probe, arena)..." />
+      <div class="pills" id="cat-pills">
+        <button class="pill active" data-cat="all">All</button>
+        <button class="pill" data-cat="monetization">Monetization</button>
+        <button class="pill" data-cat="security">Security</button>
+        <button class="pill" data-cat="demand">Demand Signals</button>
+        <button class="pill" data-cat="arena">Arena</button>
+      </div>
+      <div id="feed-status" class="status-line">Loading live api/issues.json...</div>
+    </section>
+
+    <main id="timeline" class="timeline"></main>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
